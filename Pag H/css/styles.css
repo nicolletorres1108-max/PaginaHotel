@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+    background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+    url(../Img/logo_2.png);
+    background-size: 10%;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.cabecera{
+   background: radial-gradient(circle, rgb(69, 209, 255), rgb(0, 121, 213));
+    width: 70%;
+    height: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px 25px 0 0;
+}
+
+.cabecera img{
+    object-fit: cover;
+    height: 90%;
+}
+
+.cabecera img:hover{
+    object-fit: cover;
+    height: 100%;
+    transition: 0.25s;
+}
+
+
+.menu{
+    background: radial-gradient(circle, rgb(69, 209, 255), rgb(0, 121, 213));
+    width: 70%;
+    height: 15%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.enlace{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.enlace img{
+    object-fit: cover;
+    height: 50%;
+}
+
+#link_1{
+    background-color: #00D6E6;
+}
+
+#link_2{
+    background-color: #0045E6;
+}
+
+#link_3{
+    background-color: #000;
+}
+
+#link_4{
+    background-color: #008DE6;
+}
+
+#link_5{
+    background-color: #8600E6;
+}
+
+
+#link_1:hover{
+    background-color: #ff6b6b;
+    transition: 0.25s;
+}
+
+#link_2:hover{
+    background-color: #ff6b6b;
+    transition: 0.25s;
+}
+
+#link_3:hover{
+    background-color: #ff6b6b;
+    transition: 0.25s;
+}
+
+#link_4:hover{
+    background-color: #ff6b6b;
+    transition: 0.25s;
+}
+
+#link_5:hover{
+    background-color: #ff6b6b;
+    transition: 0.25s;
+}
+
+.pie{
+    background: radial-gradient(circle, rgb(69, 209, 255), rgb(0, 121, 213));
+    width: 70%;
+    height:30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 0 0 25px 25px;
+}
+
+h1{
+    font-size: 36px;
+}
+
+hr{
+    width: 50px;
+    height: 8px;
+    background-color: white;
+    border: none;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+
+.pie p{
+    font-size: 17px;
+}
